@@ -1,0 +1,596 @@
+{
+  "kind": "seo-static",
+  "base_url": "https://xn--calculadoradesueo-uxb.org",
+  "pages_scanned": 29,
+  "summary": {
+    "error": 0,
+    "warning": 129,
+    "info": 27
+  },
+  "scope": "Core-field static observation of actual build; 29 HTML files include duplicate host-compatible files and a 404 template. Known warnings preserved; not deployed HTTP or indexing evidence.",
+  "provenance": {
+    "source_run": 49097774948,
+    "artifact_id": 16669397504,
+    "entry": "seo-static.json",
+    "source_sha256": "163c8992df754e0806c2d69b6070b0cc53362e102ac3b4c4635448fdf7a261b8",
+    "source_git_blob": "85e73fa5bb97570792b6a49a547baea65c516f47",
+    "workflow_checkout_commit": "87e7d1a91aafe5c5d20fac2bfdb803d3a46c2143"
+  },
+  "pages": [
+    {
+      "route": "/404.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/404"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 2,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/404"
+        }
+      ]
+    },
+    {
+      "route": "/app-calculadora-de-sueno/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/app-calculadora-de-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/app-calculadora-de-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/app-calculadora-de-sueno.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/app-calculadora-de-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/app-calculadora-de-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/blog/como-calcular-las-horas-de-sueno/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/blog/como-calcular-las-horas-de-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/blog/como-calcular-las-horas-de-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/blog/como-calcular-las-horas-de-sueno.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/blog/como-calcular-las-horas-de-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/blog/como-calcular-las-horas-de-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/blog/como-calcular-mi-ciclo-de-sueno/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/blog/como-calcular-mi-ciclo-de-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/blog/como-calcular-mi-ciclo-de-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/blog/como-calcular-mi-ciclo-de-sueno.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/blog/como-calcular-mi-ciclo-de-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 5,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/blog/como-calcular-mi-ciclo-de-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/blog/guia-ciclo-de-sueno-calculadora/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/blog/guia-ciclo-de-sueno-calculadora"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 6,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/blog/guia-ciclo-de-sueno-calculadora"
+        }
+      ]
+    },
+    {
+      "route": "/blog/guia-ciclo-de-sueno-calculadora.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/blog/guia-ciclo-de-sueno-calculadora"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 6,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/blog/guia-ciclo-de-sueno-calculadora"
+        }
+      ]
+    },
+    {
+      "route": "/blog/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/blog"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/blog"
+        }
+      ]
+    },
+    {
+      "route": "/blog.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/blog"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/blog"
+        }
+      ]
+    },
+    {
+      "route": "/calculadora-horas-de-sueno/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/calculadora-horas-de-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/calculadora-horas-de-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/calculadora-horas-de-sueno.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/calculadora-horas-de-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/calculadora-horas-de-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/contacto/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/contacto"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/contacto"
+        }
+      ]
+    },
+    {
+      "route": "/contacto.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/contacto"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/contacto"
+        }
+      ]
+    },
+    {
+      "route": "/diario-sueno/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/diario-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/diario-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/diario-sueno.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/diario-sueno"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/diario-sueno"
+        }
+      ]
+    },
+    {
+      "route": "/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": true,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/"
+        }
+      ]
+    },
+    {
+      "route": "/metodologia/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/metodologia/"
+      ],
+      "robots_meta": [
+        "index, follow"
+      ],
+      "html_lang": "es",
+      "schema_count": 0,
+      "sitemap_listed": true,
+      "in_site_links": 3,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/politica-privacidad/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/politica-privacidad"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/politica-privacidad"
+        }
+      ]
+    },
+    {
+      "route": "/politica-privacidad.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/politica-privacidad"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/politica-privacidad"
+        }
+      ]
+    },
+    {
+      "route": "/siestas/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/siestas"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/siestas"
+        }
+      ]
+    },
+    {
+      "route": "/siestas.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/siestas"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/siestas"
+        }
+      ]
+    },
+    {
+      "route": "/sobre-nosotros/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/sobre-nosotros"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/sobre-nosotros"
+        }
+      ]
+    },
+    {
+      "route": "/sobre-nosotros.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/sobre-nosotros"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/sobre-nosotros"
+        }
+      ]
+    },
+    {
+      "route": "/sonidos/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/sonidos"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/sonidos"
+        }
+      ]
+    },
+    {
+      "route": "/sonidos.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/sonidos"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/sonidos"
+        }
+      ]
+    },
+    {
+      "route": "/terminos-de-uso/",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/terminos-de-uso"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/terminos-de-uso"
+        }
+      ]
+    },
+    {
+      "route": "/terminos-de-uso.html",
+      "canonical": [
+        "https://xn--calculadoradesueo-uxb.org/terminos-de-uso"
+      ],
+      "robots_meta": [
+        "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+      ],
+      "html_lang": "es",
+      "schema_count": 2,
+      "sitemap_listed": false,
+      "in_site_links": 7,
+      "h1_count": 1,
+      "hreflang": [
+        {
+          "code": "es",
+          "href": "https://xn--calculadoradesueo-uxb.org/terminos-de-uso"
+        }
+      ]
+    }
+  ]
+}
