@@ -65,6 +65,30 @@ jobs:
           else
             echo 'SEO drift NOT_RUN: no reviewed baseline'
           fi
+      - name: Inspect exact duplicate export files (temporary review)
+        if: success()
+        continue-on-error: true
+        run: |
+          python3 - <<'PY'
+          import json, hashlib
+          from pathlib import Path
+          root = Path("dist")
+          report = json.loads(Path("qa-seo/seo-static.json").read_text(encoding="utf-8"))
+          pairs = []
+          for file in sorted(root.rglob("*.html")):
+              if file.name in ("index.html", "404.html"):
+                  continue
+              twin = file.with_suffix("") / "index.html"
+              if twin.is_file():
+                  first = hashlib.sha256(file.read_bytes()).hexdigest()
+                  second = hashlib.sha256(twin.read_bytes()).hexdigest()
+                  pairs.append({"flat": file.relative_to(root).as_posix(), "directory": twin.relative_to(root).as_posix(), "identical": first == second, "flat_sha256": first, "directory_sha256": second})
+          evidence = {"audit": report, "dual_export_pairs": pairs}
+          raw = json.dumps(evidence, ensure_ascii=True, separators=(",", ":"))
+          for i in range(0, len(raw), 1200):
+              print("SEO_EVIDENCE_CHUNK:%06d:%s" % (i//1200, raw[i:i+1200]))
+          print("SEO_EVIDENCE_END:%d" % ((len(raw)+1199)//1200))
+          PY
       - name: Retain shared static evidence
         if: always()
         continue-on-error: true
